@@ -51,6 +51,7 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var otherUrls = [
+ 'https://wanwu-shequ.pages.dev',
  'https://wanwu-shequ.github.io/',
  'https://wanwuu.pages.dev',
  'https://wanwuu.github.io/',
