@@ -33,6 +33,10 @@ ul,li,a,h4,span,font,b{
     margin: 5px auto;
     border-radius: 10px;
 }
+.field ul {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
 .field.desc ul>li {
     text-align: left;
 }
